@@ -21,6 +21,9 @@
 1. 安装了 Tampermonkey 后，直接打开
    <https://raw.githubusercontent.com/likou123/nmtools-newtab-fix/main/nmtools-newtab-fix-2.1.2.user.js>
    ，Tampermonkey 会弹出安装页，点「安装」。
+   国内直连 `raw.githubusercontent.com` 经常被阻断，打不开就换镜像（内容相同）：
+   <https://fastly.jsdelivr.net/gh/likou123/nmtools-newtab-fix@main/nmtools-newtab-fix-2.1.2.user.js>
+   或 <https://gh-proxy.com/https://raw.githubusercontent.com/likou123/nmtools-newtab-fix/main/nmtools-newtab-fix-2.1.2.user.js>。
 2. 也可以下载本仓库后，在 Tampermonkey「实用工具 → 从文件导入」选 `nmtools-newtab-fix-2.1.2.user.js`，或直接把文件拖进浏览器窗口。
 3. 同一时间只启用一个版本，旧的 2.0.x / 2.1.0 / 2.1.1 请先停用。
 
