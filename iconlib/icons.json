@@ -1,0 +1,488 @@
+{
+ "version": "2",
+ "generatedAt": "2026-11-20",
+ "minScore": 64,
+ "maxSide": 256,
+ "total": 17,
+ "dropped": [
+  {
+   "host": "www.bilibili.com",
+   "label": "BiliBili",
+   "score": 32,
+   "level": 4,
+   "url": "https://www.bilibili.com/favicon.ico",
+   "reason": "higher-res sources show different artwork (diff>40); keep the site icon",
+   "rejected": [
+    {
+     "url": "https://i0.hdslb.com/bfs/static/jinkela/long/images/512.png",
+     "score": 512,
+     "diff": 97.2
+    }
+   ]
+  },
+  {
+   "host": "mail.qq.com",
+   "label": "QQ邮箱",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  },
+  {
+   "host": "chat.openai.com",
+   "label": "chat gpt",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  },
+  {
+   "host": "kimi.moonshot.cn",
+   "label": "kimi",
+   "score": 48,
+   "level": 4,
+   "url": "https://kimi.moonshot.cn/favicon.ico",
+   "reason": "higher-res sources show different artwork (diff>40); keep the site icon",
+   "rejected": [
+    {
+     "url": "https://kimi.moonshot.cn/pwa-192.png",
+     "score": 192,
+     "diff": 40.6
+    }
+   ]
+  },
+  {
+   "host": "grok.com",
+   "label": "grok",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  },
+  {
+   "host": "gushitong.baidu.com",
+   "label": "FinScope",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  },
+  {
+   "host": "xinghuo.xfyun.cn",
+   "label": "讯飞星火",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  },
+  {
+   "host": "www.speedtest.cn",
+   "label": "测试网",
+   "score": 32,
+   "level": 4,
+   "url": "https://www.speedtest.cn/favicon.ico",
+   "reason": "higher-res sources show different artwork (diff>40); keep the site icon",
+   "rejected": [
+    {
+     "url": "https://www.speedtest.cn/images/icon/apple-touch-icon-precomposed.png",
+     "score": 152,
+     "diff": 157.9
+    }
+   ]
+  },
+  {
+   "host": "www.wenxiaobai.com",
+   "label": "问小白",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  },
+  {
+   "host": "docs.qq.com",
+   "label": "腾讯文档",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  },
+  {
+   "host": "www.lanzou.com",
+   "label": "蓝奏云",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  },
+  {
+   "host": "fanyi.baidu.com",
+   "label": "百度翻译",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  },
+  {
+   "host": "bbdc.cn",
+   "label": "不背单词",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  },
+  {
+   "host": "www.csdn.net",
+   "label": "CSDN论坛",
+   "score": 32,
+   "level": 4,
+   "url": "https://www.csdn.net/favicon.ico",
+   "reason": "higher-res sources show different artwork (diff>40); keep the site icon",
+   "rejected": [
+    {
+     "url": "https://www.csdn.net/apple-touch-icon.png",
+     "score": 64,
+     "diff": 59.1
+    },
+    {
+     "url": "https://www.csdn.net/apple-touch-icon-precomposed.png",
+     "score": 64,
+     "diff": 59.1
+    }
+   ]
+  },
+  {
+   "host": "pan.baidu.com",
+   "label": "百度网盘",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  },
+  {
+   "host": "leetcode-cn.com",
+   "label": "力扣",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  },
+  {
+   "host": "steampy.com",
+   "label": "steam py",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  },
+  {
+   "host": "zhtj.youth.cn",
+   "label": "智慧团建",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  },
+  {
+   "host": "www.xuexi.cn",
+   "label": "学习强国",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  },
+  {
+   "host": "kaifa.baidu.com",
+   "label": "开发者搜素引擎",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  },
+  {
+   "host": "www.educoder.net",
+   "label": "头哥实践平台",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  },
+  {
+   "host": "www.cpu114.com",
+   "label": "CPU性能速查",
+   "score": 0,
+   "level": 99,
+   "url": "",
+   "reason": "no source >= 64px; leave to runtime chain"
+  }
+ ],
+ "icons": [
+  {
+   "host": "aistudio.xiaomimimo.com",
+   "label": "MIMO",
+   "page": "https://aistudio.xiaomimimo.com/#/",
+   "source": "folder",
+   "origin": "C:\\Program Files\\Google\\Chrome\\Application\\png\\aistudio.xiaomimimo.com.png",
+   "score": 128,
+   "gate": "pass",
+   "file": "png/aistudio.xiaomimimo.com.png",
+   "format": "png",
+   "w": 128,
+   "h": 128,
+   "bytes": 6211,
+   "sharpen": false
+  },
+  {
+   "host": "chat.deepseek.com",
+   "label": "deepseek",
+   "page": "https://chat.deepseek.com/",
+   "source": "level3",
+   "origin": "https://fe-static.deepseek.com/chat/favicon.svg",
+   "score": 10000,
+   "gate": "pass",
+   "file": "svg/chat.deepseek.com.svg",
+   "format": "svg",
+   "w": 0,
+   "h": 0,
+   "bytes": 3642,
+   "sharpen": false
+  },
+  {
+   "host": "chatglm.cn",
+   "label": "智谱清言",
+   "page": "https://chatglm.cn/main/alltoolsdetail?lang=zh",
+   "source": "folder",
+   "origin": "C:\\Program Files\\Google\\Chrome\\Application\\png\\chatglm.cn.png",
+   "score": 64,
+   "gate": "pass",
+   "file": "png/chatglm.cn.png",
+   "format": "png",
+   "w": 64,
+   "h": 64,
+   "bytes": 2193,
+   "sharpen": false
+  },
+  {
+   "host": "claude.ai",
+   "label": "claude",
+   "page": "http://claude.ai/",
+   "source": "folder",
+   "origin": "C:\\Program Files\\Google\\Chrome\\Application\\png\\claude.ai.png",
+   "score": 64,
+   "gate": "pass",
+   "file": "png/claude.ai.png",
+   "format": "png",
+   "w": 64,
+   "h": 64,
+   "bytes": 2757,
+   "sharpen": false
+  },
+  {
+   "host": "gemini.google.com",
+   "label": "Gemini",
+   "page": "https://gemini.google.com/app?hl=zh",
+   "source": "folder",
+   "origin": "C:\\Program Files\\Google\\Chrome\\Application\\png\\gemini.google.com.png",
+   "score": 256,
+   "gate": "pass",
+   "file": "png/gemini.google.com.png",
+   "format": "png",
+   "w": 256,
+   "h": 256,
+   "bytes": 27418,
+   "sharpen": false
+  },
+  {
+   "host": "github.com",
+   "label": "GitHub",
+   "page": "https://github.com/",
+   "source": "level5",
+   "origin": "https://favicon.cccyun.cc/github.com",
+   "score": 10000,
+   "gate": "pass",
+   "file": "svg/github.com.svg",
+   "format": "svg",
+   "w": 0,
+   "h": 0,
+   "bytes": 959,
+   "sharpen": false
+  },
+  {
+   "host": "jianwai.youdao.com",
+   "label": "网易见外工作平台",
+   "page": "https://jianwai.youdao.com/index/0",
+   "source": "folder",
+   "origin": "C:\\Program Files\\Google\\Chrome\\Application\\png\\jianwai.youdao.com.png",
+   "score": 67,
+   "gate": "pass",
+   "file": "png/jianwai.youdao.com.png",
+   "format": "png",
+   "w": 67,
+   "h": 67,
+   "bytes": 1173,
+   "sharpen": false
+  },
+  {
+   "host": "latexeasy.com",
+   "label": "LatexEasy",
+   "page": "https://latexeasy.com/",
+   "source": "folder",
+   "origin": "C:\\Program Files\\Google\\Chrome\\Application\\png\\latexeasy.com.png",
+   "score": 128,
+   "gate": "pass",
+   "file": "png/latexeasy.com.png",
+   "format": "png",
+   "w": 128,
+   "h": 128,
+   "bytes": 725,
+   "sharpen": false
+  },
+  {
+   "host": "ldtstore.com.cn",
+   "label": "老弟一号",
+   "page": "https://ldtstore.com.cn/ldtools/",
+   "source": "folder",
+   "origin": "C:\\Program Files\\Google\\Chrome\\Application\\png\\ldtstore.com.cn.png",
+   "score": 64,
+   "gate": "pass",
+   "file": "png/ldtstore.com.cn.png",
+   "format": "png",
+   "w": 64,
+   "h": 64,
+   "bytes": 8976,
+   "sharpen": false
+  },
+  {
+   "host": "metaso.cn",
+   "label": "秘塔AI搜索",
+   "page": "https://metaso.cn/",
+   "source": "folder",
+   "origin": "C:\\Program Files\\Google\\Chrome\\Application\\png\\metaso.cn.png",
+   "score": 128,
+   "gate": "pass",
+   "file": "png/metaso.cn.png",
+   "format": "png",
+   "w": 128,
+   "h": 128,
+   "bytes": 7046,
+   "sharpen": false
+  },
+  {
+   "host": "noobdream.com",
+   "label": "N诺",
+   "page": "https://noobdream.com/",
+   "source": "folder",
+   "origin": "C:\\Program Files\\Google\\Chrome\\Application\\png\\noobdream.com.png",
+   "score": 256,
+   "gate": "pass",
+   "file": "png/noobdream.com.png",
+   "format": "png",
+   "w": 256,
+   "h": 256,
+   "bytes": 24744,
+   "sharpen": true
+  },
+  {
+   "host": "studio.stepfun.com",
+   "label": "阶跃星辰",
+   "page": "https://studio.stepfun.com/",
+   "source": "level1",
+   "origin": "https://studio.stepfun.com/favicon.svg",
+   "score": 10000,
+   "gate": "pass",
+   "file": "svg/studio.stepfun.com.svg",
+   "format": "svg",
+   "w": 0,
+   "h": 0,
+   "bytes": 773,
+   "sharpen": false
+  },
+  {
+   "host": "www.desmos.com",
+   "label": "demos",
+   "page": "https://www.desmos.com/calculator?lang=zh-CN",
+   "source": "folder",
+   "origin": "C:\\Program Files\\Google\\Chrome\\Application\\png\\www.desmos.com.png",
+   "score": 180,
+   "gate": "pass",
+   "file": "png/www.desmos.com.png",
+   "format": "png",
+   "w": 180,
+   "h": 180,
+   "bytes": 3048,
+   "sharpen": false
+  },
+  {
+   "host": "www.doubao.com",
+   "label": "豆包",
+   "page": "https://www.doubao.com/",
+   "source": "folder",
+   "origin": "C:\\Program Files\\Google\\Chrome\\Application\\png\\www.doubao.com.png",
+   "score": 192,
+   "gate": "pass",
+   "file": "png/www.doubao.com.png",
+   "format": "png",
+   "w": 192,
+   "h": 192,
+   "bytes": 33076,
+   "sharpen": false
+  },
+  {
+   "host": "www.iiice.cn",
+   "label": "下次一定",
+   "page": "https://www.iiice.cn/",
+   "source": "folder",
+   "origin": "C:\\Program Files\\Google\\Chrome\\Application\\png\\www.iiice.cn.png",
+   "score": 64,
+   "gate": "pass",
+   "file": "png/www.iiice.cn.png",
+   "format": "png",
+   "w": 64,
+   "h": 64,
+   "bytes": 7764,
+   "sharpen": false
+  },
+  {
+   "host": "www.liaoxuefeng.com",
+   "label": "JAVA",
+   "page": "https://www.liaoxuefeng.com/wiki/1252599548343744/1255883772263712",
+   "source": "folder",
+   "origin": "C:\\Program Files\\Google\\Chrome\\Application\\png\\www.liaoxuefeng.com.png",
+   "score": 256,
+   "gate": "pass",
+   "file": "png/www.liaoxuefeng.com.png",
+   "format": "png",
+   "w": 256,
+   "h": 256,
+   "bytes": 18770,
+   "sharpen": false
+  },
+  {
+   "host": "yuanbao.tencent.com",
+   "label": "腾讯元宝",
+   "page": "https://yuanbao.tencent.com/chat/naQivTmsDa",
+   "source": "folder",
+   "origin": "C:\\Program Files\\Google\\Chrome\\Application\\png\\yuanbao.tencent.com.png",
+   "score": 128,
+   "gate": "pass",
+   "file": "png/yuanbao.tencent.com.png",
+   "format": "png",
+   "w": 128,
+   "h": 128,
+   "bytes": 5049,
+   "sharpen": false
+  }
+ ],
+ "hostsTotal": 39,
+ "extra": [
+  {
+   "file": "demos-cache-256.png",
+   "stem": "demos",
+   "w": 256,
+   "h": 256,
+   "bytes": 52542,
+   "note": "cache-converted upscale; host-named file takes precedence",
+   "host": "desmos.com"
+  }
+ ],
+ "syncedFrom": "C:\\Program Files\\Google\\Chrome\\Application\\png"
+}
