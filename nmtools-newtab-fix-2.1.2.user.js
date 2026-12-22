@@ -15,7 +15,7 @@
 // @grant        GM_xmlhttpRequest
 // @connect      *
 // @noframes
-// @license      MIT
+// @license      LicenseRef-MITNC-1.0
 // ==/UserScript==
 
 /*

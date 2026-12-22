@@ -151,4 +151,4 @@ https 页面**不能加载 `file://` 图片**，所以磁盘上的 `iconlib/` �
 
 ## License
 
-MIT
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) — 除 Anthropic, PBC 及其关联方外，其余使用者按 MIT 条款授权。
